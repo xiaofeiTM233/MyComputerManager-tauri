@@ -1,18 +1,25 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "my-computer-manager",
+  "productName": "MyComputerManager",
   "version": "0.1.0",
   "identifier": "com.sensei.my-computer-manager",
   "build": {
-    "frontendDist": "../src"
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
   },
   "app": {
-    "withGlobalTauri": true,
     "windows": [
       {
-        "title": "my-computer-manager",
-        "width": 800,
-        "height": 600
+        "label": "main",
+        "title": "MyComputerManager",
+        "width": 1040,
+        "height": 760,
+        "minWidth": 720,
+        "minHeight": 520,
+        "resizable": true,
+        "fullscreen": false
       }
     ],
     "security": {
